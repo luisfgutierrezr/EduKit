@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dialog Product Rating -->
+    <item name="dialog_product_rating" type="id"/>
+    <item name="tv_product_title" type="id"/>
+    <item name="dialog_rating_bar" type="id"/>
+    <item name="tv_dialog_rating_value" type="id"/>
+    <item name="et_rating_comment" type="id"/>
+    <item name="btn_cancel_rating" type="id"/>
+    <item name="btn_submit_dialog_rating" type="id"/>
+    
+    <!-- Activity Product Rating -->
+    <item name="activity_product_rating" type="id"/>
+</resources> 

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp">
+
+    <RelativeLayout
+        android:id="@+id/blue_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_corners_bluec"
+        android:padding="16dp">
+
+    <!-- Foto de la oferta -->
+    <ImageView
+        android:id="@+id/iv_offer_photo"
+        android:layout_width="90dp"
+        android:layout_height="90dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="10dp"
+        android:layout_centerVertical="true"
+        android:padding="2dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/Imagen_cargada"
+        android:src="@color/white" />
+
+    <!-- Título del libro (o lo que se solicite) -->
+    <TextView
+        android:id="@+id/tv_Titulo_Libro"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="2dp"
+        android:layout_toEndOf="@+id/iv_offer_photo"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_TituloSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Edición / Autor -->
+    <TextView
+        android:id="@+id/tv_Autor"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_Titulo_Libro"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="2dp"
+        android:layout_toEndOf="@+id/iv_offer_photo"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_AutorSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Edición / Autor -->
+    <TextView
+        android:id="@+id/tv_Edicion"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_Autor"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="2dp"
+        android:layout_toEndOf="@+id/iv_offer_photo"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_EdicionSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Condición (Nuevo / Usado) -->
+    <TextView
+        android:id="@+id/tv_Estado"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_Edicion"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="2dp"
+        android:layout_toEndOf="@+id/iv_offer_photo"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_EstadoSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Precio -->
+    <TextView
+        android:id="@+id/tv_Precio"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_Estado"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="2dp"
+        android:layout_toEndOf="@+id/iv_offer_photo"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/PrecioOferta"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <ImageView
+        android:id="@+id/btn_next"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/ic_next"
+        android:contentDescription="@string/BTN_OfertarSolicitud"/>
+
+    </RelativeLayout>
+    
+    <!-- Text label for the rating button -->
+    <TextView
+        android:id="@+id/rating_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/blue_box"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="10dp"
+        android:text="Calificar producto"
+        android:textColor="@android:color/black"
+        android:fontFamily="@font/ssnormalbold"
+        android:textSize="14sp" />
+        
+    <!-- Botón de calificar - Now clearly separated below the blue box -->
+    <ImageView
+        android:id="@+id/btn_rate"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_below="@id/rating_label"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:padding="4dp"
+        android:background="@android:color/white"
+        android:contentDescription="Calificar producto"
+        android:src="@android:drawable/btn_star_big_on" />
+</RelativeLayout>

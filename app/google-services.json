@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "829371152996",
+    "project_id": "edukit-9ed8d",
+    "storage_bucket": "edukit-9ed8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829371152996:android:bc0b1b56de5489137c7d71",
+        "android_client_info": {
+          "package_name": "com.example.edukit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2oEa-ZR6c4lCJzHbkPXY-CE90HcjD0Lg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

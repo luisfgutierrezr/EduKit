@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray">
+
+    <!-- Encabezado con el título -->
+    <RelativeLayout
+        android:id="@+id/header_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/semi_rounded_corners_blue"
+        android:padding="25dp">
+
+        <TextView
+            android:id="@+id/tv_CreaUnaCuenta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:fontFamily="@font/ssnormalbold"
+            android:text="@string/Crea_una_solicitud"
+            android:textColor="@color/white"
+            android:textSize="30sp" />
+    </RelativeLayout>
+
+    <EditText
+        android:id="@+id/et_titulolibro"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@+id/header_container"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="titulolibro"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/Titulo_del_libro"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <EditText
+        android:id="@+id/et_autorlibro"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_titulolibro"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="autorlibro"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/Autor_del_libro"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <EditText
+        android:id="@+id/et_edicionlibro"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_autorlibro"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="edicionlibro"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/Edicion_del_libro"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Campo Teléfono -->
+    <EditText
+        android:id="@+id/et_estadolibro"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_edicionlibro"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="estadolibro"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/Estado_del_libro"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Botón para crear la cuenta -->
+    <Button
+        android:id="@+id/btn_create_solicitud"
+        android:layout_width="380dp"
+        android:layout_height="60dp"
+        android:layout_below="@id/et_estadolibro"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/ssnormalblack"
+        android:text="@string/Solicitar"
+        android:textColor="@color/white"
+        android:textSize="25sp" />
+
+</RelativeLayout>

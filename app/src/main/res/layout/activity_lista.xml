@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/fragment_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray">
+
+    <include
+        android:id="@+id/include_icons_bar"
+        layout="@layout/custom_icons_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="90dp" />
+
+    <TextView
+        android:id="@+id/TV_TuLista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/include_icons_bar"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/tu_lista"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_cargarImagen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/TV_TuLista"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="25dp"
+        android:layout_marginStart="25dp"
+        android:drawablePadding="4dp"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/Cargar_imagen_lista"
+        android:backgroundTint="@color/blueC"
+        android:textColor="@color/gray"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/ivLista"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="25dp"
+        android:layout_below="@id/btn_cargarImagen"
+        android:layout_above="@id/bottom_nav_menu"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/Imagen_cargada"/>
+
+    <TextView
+        android:id="@+id/TV_TextoReconocido"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/bottom_nav_menu"
+        android:layout_marginStart="25dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/tu_lista"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <com.ismaeldivita.chipnavigation.ChipNavigationBar
+        android:id="@+id/bottom_nav_menu"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="15dp"
+        android:background="@drawable/rounded_corners_blue"
+        android:elevation="8dp"
+        app:cnb_iconSize="50dp"
+        app:cnb_menuResource="@menu/bottom_nav_menu"
+        app:cnb_orientationMode="horizontal"
+        app:cnb_radius="8dp"
+        app:cnb_unselectedColor="@color/white" />
+
+</RelativeLayout>

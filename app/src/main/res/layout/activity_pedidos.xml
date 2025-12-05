@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/fragment_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray"
+    >
+
+    <include
+        android:id="@+id/include_icons_bar"
+        layout="@layout/custom_icons_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="90dp" />
+
+    <TextView
+        android:id="@+id/TV_TusPedidos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/include_icons_bar"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/tus_pedidos"
+        android:textColor="@android:color/black"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <ListView
+        android:id="@+id/lvPedidos"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_below="@id/TV_TusPedidos"
+        android:layout_height="wrap_content"
+        android:dividerHeight="8dp"
+        android:divider="@color/transparent"
+        android:padding="16dp">
+    </ListView>
+
+</RelativeLayout>

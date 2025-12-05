@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_degradado">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="match_parent"
+        android:layout_height="170dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:contentDescription="@string/IM_Logo"
+        android:src="@drawable/logo" />
+
+    <!-- Contenedor del formulario -->
+    <RelativeLayout
+        android:id="@+id/login_container"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/logo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:background="@drawable/rounded_corners"
+        android:padding="20dp">
+        <!-- Campo de correo -->
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="10dp"
+            android:autofillHints="emailAddress"
+            android:fontFamily="@font/ssnormalbold"
+            android:hint="@string/ET_correo"
+            android:inputType="textEmailAddress"
+            android:paddingStart="16dp"
+            android:paddingEnd="0dp"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <!-- Campo de contraseña -->
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/email"
+            android:layout_marginBottom="10dp"
+            android:autofillHints="password"
+            android:fontFamily="@font/ssnormalbold"
+            android:hint="@string/ET_contraseña"
+            android:inputType="textPassword"
+            android:paddingStart="16dp"
+            android:paddingEnd="0dp"
+            android:textColor="@color/black"
+            android:textSize="20sp" />
+
+        <!-- Botón de Login -->
+        <Button
+            android:id="@+id/btn_login"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_below="@id/password"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/blue"
+            android:fontFamily="@font/ssnormalblack"
+            android:text="@string/BT_Login"
+            android:textColor="@color/white"
+            android:textSize="20sp" />
+    </RelativeLayout>
+
+    <!-- Enlace de registro -->
+    <Button
+        android:id="@+id/btn_register"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/login_container"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="5dp"
+        android:backgroundTint="@color/transparent"
+        android:fontFamily="@font/ssnormalblack"
+        android:text="@string/BT_Registro"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+</RelativeLayout>

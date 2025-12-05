@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray">
+
+    <!-- Encabezado con el título -->
+    <RelativeLayout
+        android:id="@+id/header_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@drawable/semi_rounded_corners_blue"
+        android:padding="25dp">
+
+        <TextView
+            android:id="@+id/tv_CreaUnaCuenta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:fontFamily="@font/ssnormalbold"
+            android:text="@string/TV_CreaUnaCuenta"
+            android:textColor="@color/white"
+            android:textSize="30sp" />
+    </RelativeLayout>
+
+    <!-- Campo Full Name -->
+    <EditText
+        android:id="@+id/et_full_name"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@+id/header_container"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="name"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/ET_NombreC"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Campo Email -->
+    <EditText
+        android:id="@+id/et_email"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_full_name"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="emailAddress"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/ET_correo"
+        android:inputType="textEmailAddress"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Campo Dirección -->
+    <EditText
+        android:id="@+id/et_direccion"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_email"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="postalAddress"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/ET_Direccion"
+        android:inputType="text"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Campo Teléfono -->
+    <EditText
+        android:id="@+id/et_telefono"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_direccion"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="phone"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/ET_Telefono"
+        android:inputType="phone"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Campo Password -->
+    <EditText
+        android:id="@+id/et_password"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_telefono"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="password"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/ET_contraseña"
+        android:inputType="textPassword"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Campo Repeat Password -->
+    <EditText
+        android:id="@+id/et_repeat_password"
+        android:layout_width="380dp"
+        android:layout_height="50dp"
+        android:layout_below="@id/et_password"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="12dp"
+        android:autofillHints="password"
+        android:background="@drawable/rounded_corners"
+        android:fontFamily="@font/ssnormalbold"
+        android:hint="@string/ET_2contraseña"
+        android:inputType="textPassword"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/black" />
+
+    <!-- Botón para crear la cuenta -->
+    <Button
+        android:id="@+id/btn_create_account"
+        android:layout_width="380dp"
+        android:layout_height="60dp"
+        android:layout_below="@id/et_repeat_password"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/blue"
+        android:fontFamily="@font/ssnormalblack"
+        android:text="@string/BT_Regis"
+        android:textColor="@color/white"
+        android:textSize="25sp" />
+
+</RelativeLayout>

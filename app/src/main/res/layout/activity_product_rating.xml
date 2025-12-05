@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray"
+    tools:context=".ProductRatingActivity">
+
+    <!-- Título de la pantalla -->
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:background="@color/blue"
+        android:fontFamily="@font/ssnormalbold"
+        android:padding="16dp"
+        android:text="Calificar Producto"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <!-- Incluir el layout de calificación de producto -->
+    <include
+        android:id="@+id/rating_layout"
+        layout="@layout/product_rating_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_title"
+        android:layout_margin="16dp" />
+
+    <!-- Espacio para mostrar calificaciones existentes -->
+    <TextView
+        android:id="@+id/tv_existing_ratings_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/rating_layout"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="Calificaciones de otros usuarios"
+        android:textColor="@color/black"
+        android:textSize="16sp" />
+
+    <!-- RecyclerView para la lista de calificaciones -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_ratings"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tv_existing_ratings_label"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        tools:ignore="SpeakableTextPresentCheck" />
+
+    <!-- Mensaje cuando no hay calificaciones -->
+    <TextView
+        android:id="@+id/tv_no_ratings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_existing_ratings_label"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="32dp"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="No hay calificaciones para este producto"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+</RelativeLayout> 

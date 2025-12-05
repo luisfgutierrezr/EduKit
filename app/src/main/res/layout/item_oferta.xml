@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    android:background="@drawable/rounded_corners_bluec"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/iv_offer_photo"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="10dp"
+        android:layout_centerVertical="true"
+        android:padding="2dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/Imagen_cargada"
+        android:src="@color/white" />
+
+    <LinearLayout
+        android:id="@+id/textos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/iv_offer_photo"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:layout_marginStart="15dp">
+
+        <TextView
+            android:id="@+id/tv_Ofertante"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/usuario"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:fontFamily="@font/ssnormalbold" />
+
+        <TextView
+            android:id="@+id/tv_Precio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ofrece_por"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:fontFamily="@font/ssnormalbold"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/btn_next"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/ic_next"
+        android:contentDescription="@string/BTN_OfertarSolicitud"/>
+
+</RelativeLayout>

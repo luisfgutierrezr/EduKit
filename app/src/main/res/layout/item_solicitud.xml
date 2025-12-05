@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="150dp"
+    android:layout_margin="16dp"
+    android:background="@drawable/rounded_corners_bluec"
+    android:padding="16dp">
+
+    <!-- Foto de quien solicita -->
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/iv_user_photo"
+        android:layout_width="100dp"
+        android:layout_height="80dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="20dp"
+        android:padding="2dp"
+        android:scaleType="centerCrop"
+        android:src="@color/white" />
+
+    <!-- Etiqueta: "Solicito:" (o "Solicita:") -->
+    <TextView
+        android:id="@+id/tv_solicitoLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@+id/iv_user_photo"
+        android:layout_marginStart="5dp"
+        android:layout_toEndOf="@+id/btnOfertar"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_Solicitud"
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Título del libro (o lo que se solicite) -->
+    <TextView
+        android:id="@+id/tv_Titulo_Libro"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_solicitoLabel"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="2dp"
+        android:layout_toEndOf="@+id/btnOfertar"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_TituloSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Edición / Autor -->
+    <TextView
+        android:id="@+id/tv_Autor"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_Titulo_Libro"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="2dp"
+        android:layout_toEndOf="@+id/btnOfertar"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_AutorSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Edición / Autor -->
+    <TextView
+        android:id="@+id/tv_Edicion"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_Autor"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="2dp"
+        android:layout_toEndOf="@+id/btnOfertar"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_EdicionSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Condición (Nuevo / Usado) -->
+    <TextView
+        android:id="@+id/tv_Estado"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_Edicion"
+        android:layout_marginStart="5dp"
+        android:layout_marginTop="2dp"
+        android:layout_toEndOf="@+id/btnOfertar"
+        android:fontFamily="@font/ssnormalbold"
+        android:text="@string/TV_EstadoSolicitud"
+        android:textColor="@android:color/white"
+        android:textSize="14sp" />
+
+    <!-- Botón "OFERTAR" -->
+    <Button
+        android:id="@+id/btnOfertar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/iv_user_photo"
+        android:layout_marginStart="5dp"
+        android:backgroundTint="@color/white"
+        android:fontFamily="@font/ssnormalblack"
+        android:text="@string/BTN_OfertarSolicitud"
+        android:textAllCaps="true"
+        android:textAlignment="center"
+        android:textColor="@color/blue"
+        android:textSize="15sp" />
+
+</RelativeLayout>
